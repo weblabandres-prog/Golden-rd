@@ -1,0 +1,5 @@
+1. Extrae el ZIP y abre index.html.
+2. Pon tus fotos en la carpeta "fotos" con los nombres que uses en productos.js:
+   Ejemplo: champu.jpg, cera.jpg, silicona.jpg, gomas.jpg, cristales.jpg, motor.jpg, leather.jpg, etc.
+3. Para cambiar productos, precios o WhatsApp, abre productos.js con el Bloc de notas.
+4. No borres logo-encabezado.webp ni logo-portada.webp dentro de la carpeta "fotos".

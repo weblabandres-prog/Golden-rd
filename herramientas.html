@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Herramientas | Químicos Golden RD</title>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="catalogo.css">
+</head>
+<body data-cat="Herramientas">
+  <div class="top">
+    <b>OFERTAS</b>Combo de lavado para tu carro. <a href="index.html#oferta">Ver oferta</a>
+  </div>
+  <div class="info">
+    <span>Ventas al detalle y al por mayor</span>
+    <span>Pedidos en línea</span>
+    <span>Atención por WhatsApp</span>
+  </div>
+
+  <header>
+    <div class="w">
+      <a class="logo" href="index.html">
+        <img src="fotos/logo-encabezado.webp" alt="Químicos Golden RD by SZ">
+      </a>
+      <div class="busca">
+        <input id="q" type="search" placeholder="Busca en herramientas…" aria-label="Buscar productos" oninput="buscarProducto()">
+        <button type="button" aria-label="Buscar" onclick="buscarProducto()">Buscar</button>
+      </div>
+      <a class="btn" href="#carrito">Mi pedido (<span id="n">0</span>)</a>
+    </div>
+  </header>
+
+  <nav aria-label="Secciones">
+    <div class="w">
+      <a class="cat1" href="index.html">← Inicio</a>
+      <a href="catalogo.html">Todo el catálogo</a>
+      <a href="abrillantadores.html">Abrillantadores</a>
+      <a href="shampos.html">Shampoos</a>
+      <a href="cremas-leather.html">Cremas Leather</a>
+      <a href="herramientas.html">Herramientas</a>
+    </div>
+  </nav>
+
+  <main class="w">
+    <section id="catalogo">
+      <h2 id="titulo-cat">Herramientas</h2>
+      <div class="fil" id="fil"></div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section id="carrito">
+      <h2>Mi pedido</h2>
+      <div id="pedido">
+        <div id="lista"></div>
+        <input id="nombre" placeholder="Tu nombre" aria-label="Tu nombre">
+        <input id="dir" placeholder="Dirección o sector" aria-label="Dirección o sector">
+        <button type="button" onclick="enviar()">Enviar pedido por WhatsApp</button>
+        <p id="aviso" role="alert"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto">
+    <div class="w">
+      <div><h3>Químicos Golden RD by SZ</h3><p>Productos para carros.</p></div>
+      <div><h3>Contacto</h3><a href="#" onclick="abrir('Hola, tengo una consulta.'); return false;">Escríbenos por WhatsApp</a></div>
+    </div>
+  </footer>
+
+  <button type="button" class="wa" onclick="abrir('Hola, quiero hacer una consulta.')">Hablemos por WhatsApp</button>
+  <script src="productos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

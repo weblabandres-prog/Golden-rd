@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Químicos Golden RD | Productos para carros</title>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-cat="Todos" data-limite="8">
+  <div class="top">
+    <b>OFERTAS</b>Combo de lavado para tu carro. <a href="#oferta">Ver oferta</a>
+  </div>
+  <div class="info">
+    <span>Ventas al detalle y al por mayor</span>
+    <span>Pedidos en línea</span>
+    <span>Atención por WhatsApp</span>
+  </div>
+
+  <header>
+    <div class="w">
+      <a class="logo" href="index.html">
+        <img src="fotos/logo-encabezado.webp" alt="Químicos Golden RD by SZ">
+      </a>
+      <div class="busca">
+        <input id="q" type="search" placeholder="Busca champú, cera, silicona…" aria-label="Buscar productos" oninput="buscarProducto()" onkeydown="if(event.key==='Enter') irAlCatalogo()">
+        <button type="button" aria-label="Buscar" onclick="irAlCatalogo()">Buscar</button>
+      </div>
+      <a class="btn" href="#carrito">Mi pedido (<span id="n">0</span>)</a>
+    </div>
+  </header>
+
+  <nav aria-label="Secciones">
+    <div class="w">
+      <a class="cat1" href="catalogo.html">Todo el catálogo</a>
+      <a href="abrillantadores.html">Abrillantadores</a>
+      <a href="shampos.html">Shampoos</a>
+      <a href="cremas-leather.html">Cremas Leather</a>
+      <a href="herramientas.html">Herramientas</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </nav>
+
+  <div class="hero"><div class="w">
+  <div><h1>Brillo que<br><em>se nota</em></h1>
+  <p>Shampoos, abrillantadores, cremas para interiores y equipos para lavar tu carro o montar tu car wash.</p>
+  <div class="acc"><a class="btn" href="catalogo.html">Ver catálogo</a><a class="btn borde" href="#mayoristas">Comprar al por mayor</a></div></div>
+  <img class="marca" src="fotos/logo-portada.webp" alt="Químicos Golden RD by SZ">
+</div></div>
+<div class="datos">
+  <div><b>Detalle y por mayor</b>Para tu carro o tu negocio</div>
+  <div><b>4 a 48 horas</b>Laborables, tras reflejarse el depósito</div>
+  <div><b>Envíos</b>En pedidos desde RD$1,500</div>
+  <div><b>WhatsApp</b>Pide y confirma por chat</div>
+</div>
+
+<main class="w">
+<section id="categorias"><h2>Categorías</h2><div class="cats"><a class="cat-link" href="shampos.html"><div class="foto"><img src="fotos/champu.jpg" alt="" loading="lazy"></div>Shampoos</a><a class="cat-link" href="abrillantadores.html"><div class="foto"><img src="fotos/gomas.jpg" alt="" loading="lazy"></div>Abrillantadores</a><a class="cat-link" href="cremas-leather.html"><div class="foto"><img src="fotos/leather.jpg" alt="" loading="lazy"></div>Cremas Leather</a><a class="cat-link" href="herramientas.html"><div class="foto"><img src="fotos/motor.jpg" alt="" loading="lazy"></div>Herramientas y equipos</a></div></section>
+
+<section id="catalogo"><h2>Productos destacados</h2><div class="fil" id="fil"></div><div class="grid" id="grid"></div>
+  <div class="centro"><a class="btn" href="catalogo.html">Ver todos los productos</a></div></section>
+
+<section id="oferta"><div class="combo"><div><h2>Combo de lavado</h2><p id="combo-texto"></p></div><button type="button" onclick="combo()">Agregar combo</button></div></section>
+
+<section><h2>Para lucir como nuevo</h2><div class="galeria">
+  <img src="fotos/promo-shampoo.jpg" alt="Shampoo encerado Golden RD" loading="lazy">
+  <img src="fotos/promo-hidro.jpg" alt="Hidrolavadora de 2700 PSI" loading="lazy">
+  <img src="fotos/promo-detailing.jpg" alt="Línea de detailing Golden RD" loading="lazy">
+</div></section>
+
+<section id="como"><h2>¿Cómo comprar?</h2><div class="why">
+  <div><h3>1. Elige</h3><p>Agrega los productos a tu carrito.</p></div>
+  <div><h3>2. Completa</h3><p>Escribe tus datos y elige si quieres envío.</p></div>
+  <div><h3>3. Envía</h3><p>Manda el pedido por WhatsApp.</p></div>
+  <div><h3>4. Recibe</h3><p>Haz tu depósito y coordinamos la entrega.</p></div>
+</div></section>
+
+<section id="mayoristas"><div class="mayor"><h2>Impulsa tu negocio</h2>
+  <p>Precios al por mayor para car wash, lavaderos, repuestos automotrices y ferreterías.</p>
+  <button type="button" onclick="abrir('Hola, quiero información de precios al por mayor.')">Pedir precios</button></div></section>
+
+<section><h2>Preguntas frecuentes</h2><details><summary>¿Cómo hago un pedido?</summary><p>Agrega los productos al carrito, completa tus datos y envía el pedido por WhatsApp.</p></details><details><summary>¿Hacen envíos?</summary><p>Sí, en pedidos desde RD$1,500. Elige la forma de envío en el carrito.</p></details><details><summary>¿Cuánto tarda la entrega?</summary><p>De 4 a 48 horas laborables después de que el depósito se refleje en la cuenta.</p></details><details><summary>¿Venden para negocios?</summary><p>Sí: car wash, repuestos automotrices y ferreterías pueden pedir precios al por mayor.</p></details></section>
+</main>
+
+<footer id="contacto">
+    <div class="w">
+      <div>
+        <h3>Químicos Golden RD by SZ</h3>
+        <p>Productos para carros.</p>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <a href="#" onclick="abrir('Hola, tengo una consulta.'); return false;">Escríbenos por WhatsApp</a>
+        <p>Santo Domingo, Rep. Dom.</p>
+      </div>
+      <div>
+        <h3>Redes</h3>
+        <a href="https://instagram.com/quimicosgoldenrd" target="_blank" rel="noopener">Instagram</a><a href="https://facebook.com/quimicosgoldenrd" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" class="wa" onclick="abrir('Hola, quiero hacer una consulta.')">Hablemos por WhatsApp</button>
+
+  <script src="productos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
